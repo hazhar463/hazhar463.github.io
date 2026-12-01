@@ -1,4 +1,5 @@
 {"note":"Bubble Reef Rescue holiday sales (APP-RULES §39). The game reads this file at start; dates are the player's local days, first and last day included. Edit to change dates; invalid files are ignored.",
+ "winter":{"start":"2026-12-10","end":"2027-01-03"},
  "sales":[
   {"id":"winter","name":"Winter Sale","percent":30,"start":"2026-12-10","end":"2026-12-19"},
   {"id":"christmas","name":"Christmas Sale","percent":50,"start":"2026-12-20","end":"2026-12-26"},
